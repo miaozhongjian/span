@@ -1,0 +1,122 @@
+[
+    {
+      "index": 1,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". What was the {to_calendar} calendar date {n} days ago?",
+      "template_info": {
+        "query_type": "wh-question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} days ago",
+        "reasoning_action": "+ timedelta(days = - {n})"
+      }
+    },
+    {
+      "index": 2,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". What is the {to_calendar} calendar date {n} days later?",
+      "template_info": {
+        "query_type": "wh-question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} days later",
+        "reasoning_action": "+ timedelta(days = {n})"
+      }
+    },
+    {
+      "index": 3,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". Was the {to_calendar} calendar date {n} days ago equivalent to the date \"{expected_date_str}\"?",
+      "template_info": {
+        "query_type": "yes/no question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} days ago",
+        "reasoning_action": "+ timedelta(days = - {n})"
+      }
+    },
+    {
+      "index": 4,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". Is the {to_calendar} calendar date {n} days later equivalent to the date \"{expected_date_str}\"?",
+      "template_info": {
+        "query_type": "yes/no question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} days later",
+        "reasoning_action": "+ timedelta(days = {n})"
+      }
+    },
+    {
+      "index": 5,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". What was the {to_calendar} calendar date {n} weeks ago?",
+      "template_info": {
+        "query_type": "wh-question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} weeks ago",
+        "reasoning_action": "+ timedelta(days = - {n} * 7)"
+      }
+    },
+    {
+      "index": 6,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". What is the {to_calendar} calendar date {n} weeks later?",
+      "template_info": {
+        "query_type": "wh-question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} weeks later",
+        "reasoning_action": "+ timedelta(days = {n} * 7)"
+      }
+    },
+    {
+      "index": 7,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". Was the {to_calendar} calendar date {n} weeks ago equivalent to the date \"{expected_date_str}\"?",
+      "template_info": {
+        "query_type": "yes/no question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} weeks ago",
+        "reasoning_action": "+ timedelta(days = - {n} * 7)"
+      }
+    },
+    {
+      "index": 8,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". Is the {to_calendar} calendar date {n} weeks later equivalent to the date \"{expected_date_str}\"?",
+      "template_info": {
+        "query_type": "yes/no question",
+        "reasoning_type": "date-based",
+        "reasoning_content": "{n} weeks later",
+        "reasoning_action": "+ timedelta(days = {n} * 7)"
+      }
+    },
+    {
+      "index": 9,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". Is the {to_calendar} calendar date of the {from_calendar} festival \"{festival}\" {n} years later equivalent to the date \"{expected_date_str}\"?",
+      "template_info":{
+        "query_type": "yes/no question",
+        "reasoning_type": "festival-based",
+        "reasoning_content": "{n} years later",
+        "reasoning_action": " + {n}"
+      }
+    },
+    {
+      "index": 10,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". Was the {to_calendar} calendar date of the {from_calendar} festival \"{festival}\" {n} years ago equivalent to the date \"{expected_date_str}\"?",
+      "template_info":{
+        "query_type": "yes/no question",
+        "reasoning_type": "festival-based",
+        "reasoning_content": "{n} years ago",
+        "reasoning_action": " - {n}"
+      }
+    },
+    {
+      "index": 11,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". What is the {to_calendar} calendar date of the {from_calendar} festival \"{festival}\" {n} years later?",
+      "template_info":{
+        "query_type": "wh-question",
+        "reasoning_type": "festival-based",
+        "reasoning_content": "{n} years later",
+        "reasoning_action": " + {n}"
+      }
+    },
+    {
+      "index": 12,
+      "template": "Today's date on the {from_calendar} calendar is \"{system_date_str}\". What was the {to_calendar} calendar date of the {from_calendar} festival \"{festival}\" {n} years ago?",
+      "template_info":{
+        "query_type": "wh-question",
+        "reasoning_type": "festival-based",
+        "reasoning_content": "{n} years ago",
+        "reasoning_action": " - {n}"
+      }
+    }
+  ]

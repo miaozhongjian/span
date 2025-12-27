@@ -1,0 +1,24 @@
+# Data processing and analysis
+numpy>=1.21.0
+pandas>=1.3.0
+tqdm>=4.62.0
+
+# Visualization and plotting
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# HTTP requests and API communication
+requests>=2.25.0
+
+# Calendar conversion libraries
+convertdate>=2.3.0
+lunarcalendar>=0.0.1
+
+# Alibaba Cloud DashScope (for Qwen models)
+dashscope>=1.10.0
+
+# Token counting for OpenAI models
+tiktoken>=0.3.0
+
+# OpenAI official Python client
+openai>=0.27.0

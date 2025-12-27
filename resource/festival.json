@@ -1,0 +1,31 @@
+{
+    "gregorian": {
+        "New Year's Day": "1-1",
+        "Valentine's Day": "2-14",
+        "International Women's Day": "3-8",
+        "International Workers' Day": "5-1",
+        "International Children's Day": "6-1",
+        "Halloween": "10-31",
+        "Christmas Day": "12-25"
+    },
+    "lunar": {
+        "Chinese New Year": "1-1",
+        "Lantern Festival": "1-15",
+        "Dragon Boat Festival": "5-5",
+        "Chinese Valentine's Day": "7-7",
+        "Ghost Festival": "7-15",
+        "Mid-Autumn Festival": "8-15"
+    },
+    "islamic": {
+        "Hijri New Year": "1-1",
+        "Isra and Mi'raj": "7-27",
+        "Eid al-Fitr": "10-1",
+        "Eid al-Adha": "12-10"
+    },
+    "persian":{
+        "Persian New Year":"1-1",
+        "Sizdah Be-dar": "1-13",
+        "Mehregan Festival": "7-16",
+        "Tirgan Festival": "4-13"
+    }
+}
